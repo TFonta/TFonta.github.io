@@ -164,6 +164,7 @@ section {
   width: 48px;
   height: auto;
   margin-top: 16px;
+  background: transparent;
 }
 
 h1 {

@@ -56,6 +56,7 @@ python3 -m unittest discover -s tests -v
 - Update the footer's “Last updated” date when editing that content.
 - Edit `styles.css` to change the layout or colors.
 - The portrait is `images/io_crop.png`.
+- The IMPLab affiliation logo is `images/implab_lightcolor.png`.
 - The Cat navigation tab links to Klathu's photo section, using `images/klathu.jpeg`.
 
 Profile and contact information come from the [University of Parma profile](https://personale.unipr.it/ugovdocenti/person/199302).

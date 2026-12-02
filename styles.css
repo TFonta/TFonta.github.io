@@ -181,8 +181,38 @@ h1 {
   margin-top: 24px;
 }
 
+.laboratory {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.laboratory-logo {
+  display: block;
+  width: 120px;
+  height: auto;
+  padding: 10px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.laboratory p {
+  flex: 1 1 200px;
+}
+
 .biography {
-  margin-top: 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.biography li + li {
+  margin-top: 8px;
 }
 
 .profile-links {

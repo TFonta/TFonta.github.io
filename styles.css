@@ -397,10 +397,6 @@ address {
     gap: 18px;
   }
 
-  .laboratory-logo {
-    width: 40px;
-  }
-
   .profile {
     grid-template-columns: minmax(0, 1fr) 128px;
     gap: 28px;

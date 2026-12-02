@@ -1,0 +1,76 @@
+{
+  "source": "https://scholar.google.com/citations?user=29v-y4sAAAAJ&hl=en&sortby=pubdate&pagesize=100",
+  "fetched_at": "2026-12-02T12:18:12+00:00",
+  "publications": [
+    {
+      "title": "Divide and Align: Disentangled Vision-Language Learning for Text-Based Person Anomaly Search",
+      "authors": "A Ergasti, T Fontanini, C Ferrari, M Bertozzi, A Prati",
+      "venue": "European Conference on Computer Vision, 638-653",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:dhFuZR0502QC"
+    },
+    {
+      "title": "HTR-MB: Combining Mamba and BiLSTM for Handwritten Text Recognition",
+      "authors": "F Botti, V Bernuzzi, T Fontanini, M Bertozzi, A Prati",
+      "venue": "Pattern Recognition, 114858",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:QIV2ME_5wuYC"
+    },
+    {
+      "title": "TECMO: Efficient Temporal Cross-Interaction Module for Long Synchronized Audio-Video Generation",
+      "authors": "A Ergasti, G Tarollo, F Botti, T Fontanini, C Ferrari, M Bertozzi, A Prati",
+      "venue": "IEEE Transactions on Multimedia",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:9ZlFYXVOiuMC"
+    },
+    {
+      "title": "Machine learning-assisted development of a fast Mechanochemical Johnson–Corey–Chaykovsky reaction",
+      "authors": "F Mele, AM Constantin, M Barezzi, L Rossi, A Ergasti, T Fontanini, ...",
+      "venue": "Nature Communications",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:M3ejUd6NZC8C"
+    },
+    {
+      "title": "Revisiting Text-Guided Style Transfer Through Mamba: A Fast and Memory-Efficient Architecture",
+      "authors": "F Botti, T Calzetti, A Ergasti, T Fontanini, A Prati",
+      "venue": "IEEE Access",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:Wp0gIr-vW9MC"
+    },
+    {
+      "title": "Mcgm-styler: free-form styler for mask conditional text-to-image generative model: R. Skaik et al.",
+      "authors": "R Skaik, L Rossi, T Fontanini, A Prati",
+      "venue": "The Visual Computer 42 (1), 65",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:aqlVkmm33-oC"
+    },
+    {
+      "title": "WaveMAE: Wavelet decomposition masked auto-encoder for remote sensing",
+      "authors": "V Bernuzzi, L Rossi, T Fontanini, M Bertozzi, A Prati",
+      "venue": "arXiv preprint arXiv:2510.22697",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:4TOpqqG69KYC"
+    },
+    {
+      "title": "MARS: Paying more attention to visual attributes for text-based person search",
+      "authors": "A Ergasti, T Fontanini, C Ferrari, M Bertozzi, A Prati",
+      "venue": "ACM Transactions on Multimedia Computing, Communications and Applications 21 …",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:MXK_kJrjxJIC"
+    },
+    {
+      "title": "SISMA: Semantic Face Image Synthesis with Mamba",
+      "authors": "F Botti, A Ergasti, T Fontanini, C Ferrari, M Bertozzi, A Prati",
+      "venue": "International Conference on Image Analysis and Processing, 609-619",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:_kc_bZDykSQC"
+    },
+    {
+      "title": "U-shape mamba: State space model for faster diffusion",
+      "authors": "A Ergasti, F Botti, T Fontanini, C Ferrari, M Bertozzi, A Prati",
+      "venue": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition …",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=29v-y4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=29v-y4sAAAAJ:YOwf2qJgpHMC"
+    }
+  ]
+}

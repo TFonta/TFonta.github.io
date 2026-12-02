@@ -3,9 +3,56 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light">
+    <meta name="color-scheme" content="light dark">
     <meta name="description" content="Tomaso Fontanini, Assistant Professor at the University of Parma. Research in computer vision, deep learning, and generative models. Recent publications and contact information.">
     <meta name="theme-color" content="#ffffff">
+    <script>
+      (() => {
+        const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+        const themeColor = document.querySelector('meta[name="theme-color"]');
+        let preference = null;
+        let toggle;
+
+        try {
+          const savedTheme = localStorage.getItem("theme");
+          if (savedTheme === "light" || savedTheme === "dark") {
+            preference = savedTheme;
+          }
+        } catch {
+          // Theme switching still works when browser storage is unavailable.
+        }
+
+        function applyTheme(theme) {
+          document.documentElement.dataset.theme = theme;
+          themeColor.content = theme === "dark" ? "#171b20" : "#ffffff";
+          if (toggle) {
+            toggle.setAttribute("aria-pressed", String(theme === "dark"));
+            toggle.title = `Switch to ${theme === "dark" ? "light" : "dark"} theme`;
+          }
+        }
+
+        applyTheme(preference || (systemTheme.matches ? "dark" : "light"));
+
+        systemTheme.addEventListener("change", (event) => {
+          if (!preference) applyTheme(event.matches ? "dark" : "light");
+        });
+
+        document.addEventListener("DOMContentLoaded", () => {
+          toggle = document.querySelector(".theme-toggle");
+          applyTheme(document.documentElement.dataset.theme);
+          toggle.addEventListener("click", () => {
+            preference = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+            applyTheme(preference);
+            try {
+              localStorage.setItem("theme", preference);
+            } catch {
+              // Keep the selected theme for this visit if it cannot be saved.
+            }
+          });
+          toggle.hidden = false;
+        });
+      })();
+    </script>
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Tomaso Fontanini | University of Parma">
     <meta property="og:description" content="Assistant Professor at the University of Parma. Computer vision, deep learning, and generative models.">
@@ -23,7 +70,17 @@
           <a href="#about">About</a>
           <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
+          <a href="#cat">Cat</a>
         </nav>
+        <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false" title="Switch to dark theme" hidden>
+          <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />
+          </svg>
+          <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42" />
+          </svg>
+        </button>
       </header>
 
       <main id="main">
@@ -132,6 +189,16 @@
               43124 Parma, Italy
             </address>
           </div>
+        </section>
+
+        <section class="cat" id="cat" aria-labelledby="cat-title">
+          <div class="cat-heading">
+            <h2 id="cat-title">Meet Klathu</h2>
+          </div>
+          <figure class="cat-photo">
+            <img src="images/klathu.jpeg" width="1600" height="1200" alt="Klathu, a calico cat, curled up on a striped rug." loading="lazy" decoding="async">
+            <figcaption>Taking a well-earned break.</figcaption>
+          </figure>
         </section>
       </main>
 

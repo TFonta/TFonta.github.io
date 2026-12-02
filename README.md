@@ -2,7 +2,7 @@
 
 Personal academic website for Tomaso Fontanini, Assistant Professor at the University of Parma.
 
-The site uses plain HTML and CSS and works without JavaScript. A Python script updates the publications from Google Scholar; it uses only the Python standard library, with no packages or API keys to install.
+The site uses plain HTML and CSS, with a small inline script for the theme toggle in the top-right corner. It follows the visitor's system theme until they choose light or dark mode, then remembers that choice in their browser. The content remains accessible without JavaScript. A Python script updates the publications from Google Scholar; it uses only the Python standard library, with no packages or API keys to install.
 
 ## Preview locally
 
@@ -56,5 +56,6 @@ python3 -m unittest discover -s tests -v
 - Update the footer's “Last updated” date when editing that content.
 - Edit `styles.css` to change the layout or colors.
 - The portrait is `images/io_crop.png`.
+- The Cat navigation tab links to Klathu's photo section, using `images/klathu.jpeg`.
 
 Profile and contact information come from the [University of Parma profile](https://personale.unipr.it/ugovdocenti/person/199302).
